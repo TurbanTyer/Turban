@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honey & Co. | Sikh Wedding Turban Tying Service</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <!-- Custom Tailwind Configuration to match Logo Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-burgundy': '#640A0F', // Deep, rich red/maroon from logo
+                        'brand-gold': '#FFD700', // Gold accent color
+                        'brand-accent': '#9A1D23', // Lighter red for buttons/accents
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for elegance and mobile readability */
+        .gold-border {
+            border: 2px solid theme('colors.brand-gold');
+            box-shadow: 0 0 10px theme('colors.brand-gold');
+        }
+    </style>
+</head>
+<body class="bg-brand-burgundy font-sans text-gray-200">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-brand-burgundy/95 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <!-- LOGO IS NOW LINKED TO UPLOADED FILE -->
+                <img src="uploaded:1000414382.jpg-1c40580a-7fe6-48bf-9829-cde528bb1c06" alt="Honey & Co. Logo - Sikh Wedding Tying Service" class="h-14 w-14 rounded-full gold-border object-cover">
+                <h1 class="text-2xl sm:text-3xl font-serif font-bold text-brand-gold">Honey & Co.</h1>
+            </div>
+            
+            <!-- Mobile Menu Button (Hidden on Desktop) -->
+            <button id="menu-button" class="sm:hidden p-2 rounded-lg text-brand-gold hover:bg-brand-accent transition">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden sm:flex space-x-6 text-lg font-medium">
+                <a href="#hero" class="hover:text-brand-gold transition duration-300">Home</a>
+                <a href="#services" class="hover:text-brand-gold transition duration-300">Services</a>
+                <a href="#gallery" class="hover:text-brand-gold transition duration-300">Gallery</a>
+                <a href="#contact" class="hover:text-brand-gold transition duration-300">Contact</a>
+                <a href="#booking" class="px-4 py-1 rounded-full bg-brand-gold text-brand-burgundy font-bold hover:bg-yellow-400 transition">Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden sm:hidden absolute top-0 left-0 w-full bg-brand-burgundy shadow-xl z-40 py-4">
+        <nav class="flex flex-col items-center space-y-4 text-xl">
+            <a href="#hero" class="hover:text-brand-gold transition duration-300 w-full text-center py-2">Home</a>
+            <a href="#services" class="hover:text-brand-gold transition duration-300 w-full text-center py-2">Services</a>
+            <a href="#gallery" class="hover:text-brand-gold transition duration-300 w-full text-center py-2">Gallery</a>
+            <a href="#contact" class="hover:text-brand-gold transition duration-300 w-full text-center py-2">Contact</a>
+            <a href="#booking" class="px-6 py-2 rounded-full bg-brand-gold text-brand-burgundy font-bold mt-4 hover:bg-yellow-400 transition">Book Now</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="relative text-center py-20 sm:py-32 overflow-hidden">
+            <!-- Background detail for elegance -->
+            <div class="absolute inset-0 bg-brand-burgundy opacity-90"></div>
+            <div class="relative max-w-4xl mx-auto px-4">
+                <p class="text-lg uppercase tracking-widest text-brand-gold mb-3 font-serif">The Art of the Dastaar</p>
+                <h2 class="text-4xl sm:text-6xl font-serif font-extrabold text-white mb-6 leading-tight">
+                    Perfect Turban Tying for Your <span class="text-brand-gold">Sikh Wedding</span>
+                </h2>
+                <p class="text-xl sm:text-2xl mb-10 max-w-3xl mx-auto">
+                    Honey & Co. provides expert, professional turban tying to ensure the groom and wedding party look impeccable for their most important day.
+                </p>
+                <a href="#booking" class="inline-block px-10 py-4 bg-brand-gold text-brand-burgundy text-xl font-bold rounded-full shadow-2xl hover:bg-yellow-400 transform hover:scale-105 transition duration-300 ease-in-out">
+                    Check Availability & Book
+                </a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-16 sm:py-24 bg-[#50080B]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h3 class="text-3xl sm:text-4xl font-serif font-bold text-center text-brand-gold mb-12">Our Services</h3>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    
+                    <!-- Service 1: Groom's Turban -->
+                    <div class="p-6 rounded-xl bg-brand-burgundy shadow-xl gold-border transform hover:scale-[1.02] transition duration-300">
+                        <div class="text-5xl text-brand-gold mb-4 text-center">👑</div>
+                        <h4 class="text-2xl font-serif font-semibold text-white mb-3 text-center">The Groom's Dastar</h4>
+                        <p class="text-gray-300">
+                            The centerpiece of your wedding attire. We offer bespoke, secure, and elegantly styled turbans, ensuring perfection for all photography and ceremonies. Includes a pre-tying consultation.
+                        </p>
+                    </div>
+
+                    <!-- Service 2: Groomsmen & Family -->
+                    <div class="p-6 rounded-xl bg-brand-burgundy shadow-xl gold-border transform hover:scale-[1.02] transition duration-300">
+                        <div class="text-5xl text-brand-gold mb-4 text-center">👔</div>
+                        <h4 class="text-2xl font-serif font-semibold text-white mb-3 text-center">Party Coordination</h4>
+                        <p class="text-gray-300">
+                            Consistent and clean turban tying for the groomsmen, fathers, and close relatives. We coordinate colors and styles to seamlessly match the overall wedding theme.
+                        </p>
+                    </div>
+
+                    <!-- Service 3: Custom Styles & Fabrics -->
+                    <div class="p-6 rounded-xl bg-brand-burgundy shadow-xl gold-border transform hover:scale-[1.02] transition duration-300">
+                        <div class="text-5xl text-brand-gold mb-4 text-center">✨</div>
+                        <h4 class="text-2xl font-serif font-semibold text-white mb-3 text-center">Custom & Patka Styles</h4>
+                        <p class="text-gray-300">
+                            From classic Pagg styles to contemporary Jodhpuri or Patka variations, we cater to all preferences, handling intricate pleats and specific fabric requirements with precision.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About/Story Section -->
+        <section id="story" class="py-16 sm:py-24">
+            <div class="max-w-4xl mx-auto px-4 text-center">
+                <h3 class="text-3xl sm:text-4xl font-serif font-bold text-brand-gold mb-6">Our Promise</h3>
+                <p class="text-xl leading-relaxed text-gray-300 mb-8">
+                    The turban (Dastar) is a crown of honor and faith. At Honey & Co., we treat this responsibility with the utmost respect and artistry. Our service is built on reliability, punctuality, and a deep understanding of the cultural significance of the occasion. We guarantee a perfect, stress-free start to your wedding day.
+                </p>
+                <div class="text-brand-gold text-4xl font-serif italic">
+                    "Elegance is not standing out, but being remembered."
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery & Testimonials Section -->
+        <section id="gallery" class="py-16 sm:py-24 bg-[#50080B]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h3 class="text-3xl sm:text-4xl font-serif font-bold text-center text-brand-gold mb-12">What Our Clients Say</h3>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Testimonial 1 -->
+                    <div class="p-6 rounded-xl bg-brand-burgundy shadow-xl">
+                        <p class="italic text-lg mb-4 text-gray-300">
+                            "Absolutely incredible service! The turban was tied flawlessly and stayed perfect the entire day, even through the dancing. Highly recommend Honey & Co. for their professionalism and skill."
+                        </p>
+                        <p class="font-bold text-brand-gold">- Jaspreet S. (Groom)</p>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="p-6 rounded-xl bg-brand-burgundy shadow-xl">
+                        <p class="italic text-lg mb-4 text-gray-300">
+                            "The whole team looked synchronized and elegant. They were punctual and worked efficiently with all the groomsmen. It made the morning preparation completely stress-free."
+                        </p>
+                        <p class="font-bold text-brand-gold">- Amrit K. (Wedding Planner)</p>
+                    </div>
+                </div>
+
+                <div class="text-center mt-12">
+                     <a href="#" class="inline-block px-8 py-3 bg-white text-brand-burgundy font-bold rounded-full hover:bg-gray-200 transition">
+                        View Our Full Wedding Gallery
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking/Contact Section -->
+        <section id="booking" class="py-16 sm:py-24">
+            <div class="max-w-3xl mx-auto px-4 text-center">
+                <h3 class="text-3xl sm:text-4xl font-serif font-bold text-brand-gold mb-4">Book Your Date</h3>
+                <p class="text-xl text-gray-300 mb-8">
+                    Dates book up quickly, especially during peak wedding season. Contact us today to check availability and request a personalized quote for your special day.
+                </p>
+                
+                <form id="contact-form" class="space-y-6 text-left">
+                    <input type="text" placeholder="Your Name" class="w-full p-4 rounded-lg bg-white/10 border border-brand-gold text-white placeholder-gray-400 focus:ring-brand-gold focus:border-brand-gold transition" required>
+                    <input type="email" placeholder="Email Address" class="w-full p-4 rounded-lg bg-white/10 border border-brand-gold text-white placeholder-gray-400 focus:ring-brand-gold focus:border-brand-gold transition" required>
+                    <input type="tel" placeholder="Phone Number" class="w-full p-4 rounded-lg bg-white/10 border border-brand-gold text-white placeholder-gray-400 focus:ring-brand-gold focus:border-brand-gold transition">
+                    <input type="date" placeholder="Wedding Date" class="w-full p-4 rounded-lg bg-white/10 border border-brand-gold text-white placeholder-gray-400 focus:ring-brand-gold focus:border-brand-gold transition" required>
+                    <textarea placeholder="Your Request / Details (e.g., number of turbans, location)" rows="4" class="w-full p-4 rounded-lg bg-white/10 border border-brand-gold text-white placeholder-gray-400 focus:ring-brand-gold focus:border-brand-gold transition" required></textarea>
+                    
+                    <button type="submit" class="w-full py-4 bg-brand-gold text-brand-burgundy text-xl font-bold rounded-lg shadow-xl hover:bg-yellow-400 transform hover:scale-[1.01] transition duration-300 ease-in-out">
+                        Send Booking Inquiry
+                    </button>
+                    <!-- Note: In a real application, you would add JavaScript here to handle the form submission -->
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-burgundy border-t border-brand-gold py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 text-center text-sm text-gray-400">
+            <p>&copy; 2024 Honey & Co. Sikh Wedding Tying Service. All Rights Reserved.</p>
+            <div class="mt-4 space-x-4">
+                <a href="#" class="hover:text-brand-gold">Privacy Policy</a>
+                <span class="text-gray-600">|</span>
+                <a href="#" class="hover:text-brand-gold">Follow Us: @honeyandco_turbans</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for mobile menu functionality
+        document.getElementById('menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+        
+        // Hide mobile menu when a link is clicked
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+
+        // Simple form submission handler (prevents default action and shows message)
+        document.getElementById('contact-form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            // In a real application, AJAX would submit the form data here.
+            
+            const form = event.target;
+            const submitButton = form.querySelector('button[type="submit"]');
+
+            // Simulate loading state
+            submitButton.textContent = 'Sending...';
+            submitButton.disabled = true;
+
+            setTimeout(() => {
+                const messageBox = document.createElement('div');
+                messageBox.className = 'mt-6 p-4 rounded-lg bg-brand-gold text-brand-burgundy font-bold text-center';
+                messageBox.textContent = 'Thank you! Your inquiry has been sent. We will contact you shortly.';
+                form.parentNode.insertBefore(messageBox, form.nextSibling);
+
+                // Reset button and form (optional)
+                submitButton.textContent = 'Send Booking Inquiry';
+                submitButton.disabled = false;
+                form.reset();
+            }, 1500); 
+        });
+    </script>
+</body>
+</html>
